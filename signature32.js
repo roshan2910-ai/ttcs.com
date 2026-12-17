@@ -1,0 +1,3 @@
+(()=>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];for(const button of $$('[data-quick]'))button.addEventListener('click',()=>{const input=$('#globalQuery'),form=$('#globalSearch');if(input&&form){input.value=button.dataset.quick;form.requestSubmit();input.focus()}});
+const nav=$('#nav');if(nav){const menu=$('#menu');if(menu){nav.addEventListener('click',e=>{if(e.target.closest('a')&&matchMedia('(max-width:800px)').matches){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus()}})}}
+})();

@@ -1,0 +1,3292 @@
+[
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Salaried ITR",
+    "description": "Salary, interest and eligible deductions reporting",
+    "documents": "Form 16, AIS, bank interest statements",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#001-salaried-itr",
+    "fee": 599
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Business ITR",
+    "description": "Business income and applicable return schedules",
+    "documents": "Accounts, turnover, expense records",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#002-business-itr",
+    "fee": 3499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Freelancer ITR",
+    "description": "Professional receipts and eligible expense or presumptive treatment",
+    "documents": "Invoices, bank statements, expense records",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#003-freelancer-itr",
+    "fee": 1499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "NRI ITR",
+    "description": "Indian taxable income and residential status review",
+    "documents": "Travel dates, Indian income records, tax certificates",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#004-nri-itr",
+    "fee": 2999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Capital Gains",
+    "description": "Capital gain computation for property and securities",
+    "documents": "Purchase and sale records, brokerage statements",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#005-capital-gains",
+    "fee": 1999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Crypto & VDA Taxation",
+    "description": "Reporting virtual digital asset transactions",
+    "documents": "Exchange ledger, transaction history",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#006-crypto-vda-taxation",
+    "fee": 2999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Revised Return",
+    "description": "Correct eligible previously filed return",
+    "documents": "Original acknowledgement, corrected records",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#007-revised-return",
+    "fee": 999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Belated Return",
+    "description": "Review late filing options and applicable charges",
+    "documents": "Income records, tax payments",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#008-belated-return",
+    "fee": 999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Updated Return",
+    "description": "Review statutory eligibility for updated return",
+    "documents": "Prior returns, omitted income details",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#009-updated-return",
+    "fee": 2499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Advance Tax",
+    "description": "Estimate instalments for eligible taxpayers",
+    "documents": "Income forecast, tax credits",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#010-advance-tax",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Tax Planning",
+    "description": "Compare lawful tax treatments and deductions",
+    "documents": "Income estimates, eligible investment records",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#011-tax-planning",
+    "fee": 1499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "HUF Taxation",
+    "description": "Review HUF income and filing obligations",
+    "documents": "HUF PAN, accounts, income records",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#012-huf-taxation",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Rectification",
+    "description": "Review apparent errors in processed returns",
+    "documents": "Intimation, return acknowledgement",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#013-rectification",
+    "fee": 1499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "AIS & TIS Reconciliation",
+    "description": "Reconcile reported transactions with actual income",
+    "documents": "AIS, TIS, supporting statements",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#014-ais-tis-reconciliation",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Income tax",
+    "name": "Income Tax Notices",
+    "description": "Review notice scope and response deadlines",
+    "documents": "Notice copy, return, supporting evidence",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#015-income-tax-notices",
+    "fee": 999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "GST Registration",
+    "description": "Assess registration requirements and prepare application",
+    "documents": "PAN, business address proof, constitution documents",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#016-gst-registration",
+    "fee": 999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "GST Returns",
+    "description": "Prepare applicable GSTR-1 and GSTR-3B returns",
+    "documents": "Sales, purchases, credit notes",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#017-gst-returns",
+    "fee": 499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "GST Annual Return",
+    "description": "Review GSTR-9 and applicable reconciliation requirements",
+    "documents": "Annual accounts, GST returns",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#018-gst-annual-return",
+    "fee": 2999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "GST Amendment",
+    "description": "Update eligible registration particulars",
+    "documents": "GSTIN, revised business proofs",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#019-gst-amendment",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "GST Cancellation & Revocation",
+    "description": "Review closure or restoration eligibility",
+    "documents": "GSTIN, orders, pending returns",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#020-gst-cancellation-revocation",
+    "fee": 1499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "GST Reconciliation",
+    "description": "Match books with GST portal records",
+    "documents": "Purchase register, GSTR-2B, sales ledger",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#021-gst-reconciliation",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "GST Refund",
+    "description": "Review eligible refund category and evidence",
+    "documents": "GST returns, invoices, bank details",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#022-gst-refund",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "GST Notices",
+    "description": "Review departmental communication and response",
+    "documents": "Notice, returns, reconciliation",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#023-gst-notices",
+    "fee": 1499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "Input Tax Credit",
+    "description": "Review eligibility and mismatches",
+    "documents": "Invoices, GSTR-2B, payment records",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#024-input-tax-credit",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "E-Way Bill & E-Invoicing",
+    "description": "Review applicable transport and invoice compliance",
+    "documents": "GSTIN, invoice and transport records",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#025-e-way-bill-e-invoicing",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST",
+    "name": "LUT Registration",
+    "description": "Assist eligible exporters with LUT filing",
+    "documents": "GSTIN, export details",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#026-lut-registration",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Tax Audit",
+    "description": "Coordinate applicable audit with practising CA",
+    "documents": "Books, financial statements, tax records",
+    "source": "",
+    "url": "tax.html#027-tax-audit",
+    "fee": 9999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Statutory Audit",
+    "description": "Coordinate independent statutory audit",
+    "documents": "Financial statements, ledgers, company records",
+    "source": "",
+    "url": "tax.html#028-statutory-audit",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Internal Audit",
+    "description": "Review internal controls and operational risks",
+    "documents": "Process documents, ledgers, policies",
+    "source": "",
+    "url": "tax.html#029-internal-audit",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Bank Audit",
+    "description": "Coordinate eligible bank audit engagement",
+    "documents": "Appointment letter, branch records",
+    "source": "",
+    "url": "tax.html#030-bank-audit",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Stock Audit",
+    "description": "Review inventory records and physical verification scope",
+    "documents": "Stock ledger, warehouse records",
+    "source": "",
+    "url": "tax.html#031-stock-audit",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Forensic Audit",
+    "description": "Coordinate investigation of financial irregularities",
+    "documents": "Transaction records, investigation scope",
+    "source": "",
+    "url": "tax.html#032-forensic-audit",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Bookkeeping",
+    "description": "Maintain transaction ledgers and reconciliations",
+    "documents": "Invoices, bank statements, expense records",
+    "source": "",
+    "url": "tax.html#033-bookkeeping",
+    "fee": 1499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Financial Statements",
+    "description": "Prepare balance sheet and profit and loss schedules",
+    "documents": "Trial balance, asset and liability records",
+    "source": "",
+    "url": "tax.html#034-financial-statements",
+    "fee": 2499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "MIS Reporting",
+    "description": "Prepare management performance reports",
+    "documents": "Accounts, budgets, operating metrics",
+    "source": "",
+    "url": "tax.html#035-mis-reporting",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "Virtual CFO",
+    "description": "Support cash flow and financial planning",
+    "documents": "Management accounts, forecasts",
+    "source": "",
+    "url": "tax.html#036-virtual-cfo",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Audit & accounts",
+    "name": "CA Certification",
+    "description": "Coordinate authorised CA certification and UDIN where applicable",
+    "documents": "Purpose, supporting financial records",
+    "source": "",
+    "url": "tax.html#037-ca-certification",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Startup Registration",
+    "description": "Review suitable entity and registration steps",
+    "documents": "Founder details, proposed activity, address proof",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#038-startup-registration",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Private Limited Company",
+    "description": "Coordinate incorporation documentation",
+    "documents": "Director details, address proof, proposed names",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#039-private-limited-company",
+    "fee": 4999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "LLP Registration",
+    "description": "Coordinate LLP formation and agreement",
+    "documents": "Partner details, proposed name, address proof",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#040-llp-registration",
+    "fee": 3499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "OPC Registration",
+    "description": "Coordinate one person company formation",
+    "documents": "Member and nominee details, address proof",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#041-opc-registration",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Partnership Registration",
+    "description": "Assist partnership documentation and registration",
+    "documents": "Partner details, partnership deed",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#042-partnership-registration",
+    "fee": 2499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "ROC Compliance",
+    "description": "Review annual filing and event-based obligations",
+    "documents": "Company records, financial statements",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#043-roc-compliance",
+    "fee": 4999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Director KYC",
+    "description": "Assist applicable director KYC filing",
+    "documents": "DIN, contact and identity records",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#044-director-kyc",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Company Closure",
+    "description": "Review eligible closure route",
+    "documents": "Company records, liabilities, resolutions",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#045-company-closure",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Payroll",
+    "description": "Calculate payroll and statutory deductions",
+    "documents": "Employee records, salary structure",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#046-payroll",
+    "fee": 999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "TDS Returns",
+    "description": "Prepare applicable withholding returns",
+    "documents": "TAN, challans, deduction records",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#047-tds-returns",
+    "fee": 999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "TAN Registration",
+    "description": "Assist tax deduction account application",
+    "documents": "Entity details, authorised signatory",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#048-tan-registration",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "TDS Correction",
+    "description": "Review and correct eligible TDS statement errors",
+    "documents": "Original statement, challans, PAN records",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#049-tds-correction",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "NGO Compliance",
+    "description": "Review trust and nonprofit filing obligations",
+    "documents": "Trust deed, accounts, registrations",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#050-ngo-compliance",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "E-commerce Compliance",
+    "description": "Reconcile marketplace settlements and tax records",
+    "documents": "Marketplace reports, invoices, returns",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#051-e-commerce-compliance",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Transfer Pricing",
+    "description": "Coordinate related-party transaction compliance",
+    "documents": "Intercompany agreements, transaction records",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#052-transfer-pricing",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Project Finance Advisory",
+    "description": "Prepare financial projections and project documentation",
+    "documents": "Project costs, cash flow forecasts",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#053-project-finance-advisory",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate & business",
+    "name": "Business Valuation",
+    "description": "Coordinate appropriate valuation professional",
+    "documents": "Financial statements, business projections",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#054-business-valuation",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Civil Law",
+    "description": "Information on civil claims and remedies",
+    "documents": "Contracts, correspondence, chronology",
+    "source": "",
+    "url": "legal.html#055-civil-law",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Criminal Law",
+    "description": "Coordinate consultation on criminal proceedings",
+    "documents": "FIR or complaint, court papers",
+    "source": "",
+    "url": "legal.html#056-criminal-law",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Bail Assistance",
+    "description": "Coordinate advocate review of bail options",
+    "documents": "FIR, custody or court records",
+    "source": "",
+    "url": "legal.html#057-bail-assistance",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Family Law",
+    "description": "Information on family disputes and remedies",
+    "documents": "Marriage and family records, court papers",
+    "source": "",
+    "url": "legal.html#058-family-law",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Divorce",
+    "description": "Coordinate advice on contested or mutual consent proceedings",
+    "documents": "Marriage proof, settlement details",
+    "source": "",
+    "url": "legal.html#059-divorce",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Child Custody",
+    "description": "Coordinate advice on custody and visitation",
+    "documents": "Child records, existing orders",
+    "source": "",
+    "url": "legal.html#060-child-custody",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Domestic Violence",
+    "description": "Coordinate legal protection and remedies",
+    "documents": "Incident chronology, relevant orders",
+    "source": "",
+    "url": "legal.html#061-domestic-violence",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Property Law",
+    "description": "Review ownership and possession disputes",
+    "documents": "Title deeds, land records",
+    "source": "",
+    "url": "legal.html#062-property-law",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "RERA",
+    "description": "Review builder-buyer complaints",
+    "documents": "Builder agreement, payments, possession records",
+    "source": "",
+    "url": "legal.html#063-rera",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Consumer Disputes",
+    "description": "Review defective goods or service complaints",
+    "documents": "Invoice, complaint correspondence",
+    "source": "",
+    "url": "legal.html#064-consumer-disputes",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Cheque Bounce",
+    "description": "Review dishonoured cheque proceedings and deadlines",
+    "documents": "Cheque, return memo, correspondence",
+    "source": "",
+    "url": "legal.html#065-cheque-bounce",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Debt Recovery",
+    "description": "Review lawful recovery options",
+    "documents": "Loan or invoice records, payment history",
+    "source": "",
+    "url": "legal.html#066-debt-recovery",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Cyber Law",
+    "description": "Review online fraud and digital disputes",
+    "documents": "Screenshots, transaction references, complaint records",
+    "source": "",
+    "url": "legal.html#067-cyber-law",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Motor Accident Claims",
+    "description": "Coordinate compensation claim guidance",
+    "documents": "Accident records, medical and insurance papers",
+    "source": "",
+    "url": "legal.html#068-motor-accident-claims",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Personal & disputes",
+    "name": "Succession & Probate",
+    "description": "Review inheritance and estate procedures",
+    "documents": "Death certificate, will, family records",
+    "source": "",
+    "url": "legal.html#069-succession-probate",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Legal Notices",
+    "description": "Coordinate drafting or review of legal communication",
+    "documents": "Dispute chronology, relevant documents",
+    "source": "",
+    "url": "legal.html#070-legal-notices",
+    "fee": 999
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Agreements",
+    "description": "Coordinate contract drafting and review",
+    "documents": "Parties, scope, commercial terms",
+    "source": "",
+    "url": "legal.html#071-agreements",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Rent & Lease Agreements",
+    "description": "Review tenancy terms and documentation",
+    "documents": "Property details, parties, rent terms",
+    "source": "",
+    "url": "legal.html#072-rent-lease-agreements",
+    "fee": 499
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Will Drafting",
+    "description": "Coordinate estate wishes and execution guidance",
+    "documents": "Asset details, intended beneficiaries",
+    "source": "",
+    "url": "legal.html#073-will-drafting",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Power of Attorney",
+    "description": "Review scope and execution requirements",
+    "documents": "Principal and agent details, intended powers",
+    "source": "",
+    "url": "legal.html#074-power-of-attorney",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Affidavits",
+    "description": "Assist preparation of factual declarations",
+    "documents": "Identity proof, declaration facts",
+    "source": "",
+    "url": "legal.html#075-affidavits",
+    "fee": 299
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Corporate Law",
+    "description": "Coordinate company governance and commercial advice",
+    "documents": "Company records, agreements",
+    "source": "",
+    "url": "legal.html#076-corporate-law",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Employment Law",
+    "description": "Review employment rights and disputes",
+    "documents": "Employment contract, salary records",
+    "source": "",
+    "url": "legal.html#077-employment-law",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "POSH Compliance",
+    "description": "Review workplace prevention and complaint procedures",
+    "documents": "Workplace policies, committee records",
+    "source": "",
+    "url": "legal.html#078-posh-compliance",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Trademark",
+    "description": "Assist trademark search and filing coordination",
+    "documents": "Mark, applicant details, goods or services",
+    "source": "",
+    "url": "legal.html#079-trademark",
+    "fee": 1499
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Copyright",
+    "description": "Review protection and registration options",
+    "documents": "Work details, ownership evidence",
+    "source": "",
+    "url": "legal.html#080-copyright",
+    "fee": 1999
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Patent & Design",
+    "description": "Coordinate specialist intellectual property guidance",
+    "documents": "Invention or design description, ownership records",
+    "source": "",
+    "url": "legal.html#081-patent-design",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Insolvency",
+    "description": "Coordinate advice on insolvency proceedings",
+    "documents": "Debt records, financial statements",
+    "source": "",
+    "url": "legal.html#082-insolvency",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Arbitration",
+    "description": "Review contractual dispute resolution options",
+    "documents": "Arbitration clause, dispute records",
+    "source": "",
+    "url": "legal.html#083-arbitration",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "Tax Litigation",
+    "description": "Coordinate qualified representation for tax disputes",
+    "documents": "Orders, notices, appeal records",
+    "source": "",
+    "url": "legal.html#084-tax-litigation",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Documents & business",
+    "name": "NRI Legal Assistance",
+    "description": "Coordinate Indian legal matters for overseas clients",
+    "documents": "Identity, jurisdiction, relevant documents",
+    "source": "",
+    "url": "legal.html#085-nri-legal-assistance",
+    "fee": null
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Personal Loan",
+    "description": "Explore unsecured borrowing for personal expenses",
+    "documents": "Income proof, identity, bank statements",
+    "source": "",
+    "url": "loans.html#086-personal-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Home Loan",
+    "description": "Explore residential purchase financing",
+    "documents": "Income proof, property papers, identity",
+    "source": "",
+    "url": "loans.html#087-home-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Home Construction Loan",
+    "description": "Explore financing for construction stages",
+    "documents": "Land title, approved plan, cost estimate",
+    "source": "",
+    "url": "loans.html#088-home-construction-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Home Renovation Loan",
+    "description": "Explore home improvement financing",
+    "documents": "Property proof, renovation estimate",
+    "source": "",
+    "url": "loans.html#089-home-renovation-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Education Loan",
+    "description": "Explore eligible education financing",
+    "documents": "Admission letter, fee schedule, co-applicant details",
+    "source": "",
+    "url": "loans.html#090-education-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Vehicle Loan",
+    "description": "Explore new or used vehicle financing",
+    "documents": "Vehicle quotation, income proof",
+    "source": "",
+    "url": "loans.html#091-vehicle-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Gold Loan",
+    "description": "Explore secured lending against eligible gold",
+    "documents": "Identity, lender valuation",
+    "source": "",
+    "url": "loans.html#092-gold-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Loan Against Property",
+    "description": "Explore mortgage-backed borrowing",
+    "documents": "Property title, income records",
+    "source": "",
+    "url": "loans.html#093-loan-against-property",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Loan Against Securities",
+    "description": "Explore lending against eligible investments",
+    "documents": "Investment holdings, identity",
+    "source": "",
+    "url": "loans.html#094-loan-against-securities",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Balance Transfer",
+    "description": "Compare existing loan transfer costs and terms",
+    "documents": "Loan statement, outstanding balance",
+    "source": "",
+    "url": "loans.html#095-balance-transfer",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Retail loans",
+    "name": "Top-Up Loan",
+    "description": "Explore additional funding on eligible existing loan",
+    "documents": "Existing loan statement, income proof",
+    "source": "",
+    "url": "loans.html#096-top-up-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Business Loan",
+    "description": "Explore business expansion financing",
+    "documents": "Business registration, accounts, bank statements",
+    "source": "",
+    "url": "loans.html#097-business-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "MSME Loan",
+    "description": "Explore eligible micro and small enterprise credit",
+    "documents": "Udyam, financial records, business plan",
+    "source": "",
+    "url": "loans.html#098-msme-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Startup Loan",
+    "description": "Explore funding options for new ventures",
+    "documents": "Business plan, founder details, projections",
+    "source": "",
+    "url": "loans.html#099-startup-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Working Capital",
+    "description": "Explore operating cash requirements",
+    "documents": "Receivables, inventory, financial statements",
+    "source": "",
+    "url": "loans.html#100-working-capital",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Cash Credit & Overdraft",
+    "description": "Explore revolving business credit facilities",
+    "documents": "Bank statements, stock and receivable records",
+    "source": "",
+    "url": "loans.html#101-cash-credit-overdraft",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Machinery Loan",
+    "description": "Explore equipment purchase financing",
+    "documents": "Supplier quotation, business financials",
+    "source": "",
+    "url": "loans.html#102-machinery-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Invoice Discounting",
+    "description": "Explore financing against eligible receivables",
+    "documents": "Invoices, buyer details, payment terms",
+    "source": "",
+    "url": "loans.html#103-invoice-discounting",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Agriculture Loan",
+    "description": "Explore eligible farm financing",
+    "documents": "Land or cultivation records, crop plan",
+    "source": "",
+    "url": "loans.html#104-agriculture-loan",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Kisan Credit Card",
+    "description": "Explore eligible agricultural credit facility",
+    "documents": "Cultivation records, identity",
+    "source": "",
+    "url": "loans.html#105-kisan-credit-card",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "MUDRA",
+    "description": "Review microenterprise credit eligibility",
+    "documents": "Business plan, identity, lender requirements",
+    "source": "",
+    "url": "loans.html#106-mudra",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "PMEGP",
+    "description": "Review eligible new enterprise financing assistance",
+    "documents": "Project report, category and education records",
+    "source": "",
+    "url": "loans.html#107-pmegp",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Credit Report Guidance",
+    "description": "Review credit report errors and dispute routes",
+    "documents": "Credit report, supporting payment records",
+    "source": "",
+    "url": "loans.html#108-credit-report-guidance",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business & rural",
+    "name": "Project Report",
+    "description": "Prepare business project and financial estimates",
+    "documents": "Cost estimates, revenue assumptions",
+    "source": "",
+    "url": "loans.html#109-project-report",
+    "fee": null
+  },
+  {
+    "department": "Insurance",
+    "group": "Personal protection",
+    "name": "Life Insurance",
+    "description": "Explore financial protection for dependants",
+    "documents": "Age, income, coverage needs",
+    "source": "",
+    "url": "insurance.html#110-life-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Personal protection",
+    "name": "Term Insurance",
+    "description": "Explore pure life risk coverage",
+    "documents": "Age, income, health disclosures to insurer",
+    "source": "",
+    "url": "insurance.html#111-term-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Personal protection",
+    "name": "Health Insurance",
+    "description": "Explore hospitalisation coverage and exclusions",
+    "documents": "Age, family composition, coverage needs",
+    "source": "",
+    "url": "insurance.html#112-health-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Personal protection",
+    "name": "Senior Citizen Health Insurance",
+    "description": "Explore age-specific health cover",
+    "documents": "Age, existing coverage, insurer requirements",
+    "source": "",
+    "url": "insurance.html#113-senior-citizen-health-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Personal protection",
+    "name": "Personal Accident Insurance",
+    "description": "Explore accident-related disability and death cover",
+    "documents": "Occupation, age, coverage needs",
+    "source": "",
+    "url": "insurance.html#114-personal-accident-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Personal protection",
+    "name": "Travel Insurance",
+    "description": "Explore travel-related medical and trip risks",
+    "documents": "Destination, travel dates, age",
+    "source": "",
+    "url": "insurance.html#115-travel-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Personal protection",
+    "name": "Motor Insurance",
+    "description": "Explore mandatory third-party and optional own-damage cover",
+    "documents": "Vehicle RC, previous policy",
+    "source": "",
+    "url": "insurance.html#116-motor-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Personal protection",
+    "name": "Home Insurance",
+    "description": "Explore property and contents protection",
+    "documents": "Property details, replacement value",
+    "source": "",
+    "url": "insurance.html#117-home-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Commercial protection",
+    "name": "Business Insurance",
+    "description": "Explore business asset and liability cover",
+    "documents": "Business activity, assets, risk details",
+    "source": "",
+    "url": "insurance.html#118-business-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Commercial protection",
+    "name": "Fire Insurance",
+    "description": "Explore fire-related property protection",
+    "documents": "Premises, asset values, occupancy",
+    "source": "",
+    "url": "insurance.html#119-fire-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Commercial protection",
+    "name": "Marine Insurance",
+    "description": "Explore cargo transit risk coverage",
+    "documents": "Shipment details, cargo value, route",
+    "source": "",
+    "url": "insurance.html#120-marine-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Commercial protection",
+    "name": "Professional Indemnity",
+    "description": "Explore professional liability cover",
+    "documents": "Profession, scope, turnover",
+    "source": "",
+    "url": "insurance.html#121-professional-indemnity",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Commercial protection",
+    "name": "Cyber Insurance",
+    "description": "Explore eligible cyber incident coverage",
+    "documents": "Business systems, security controls",
+    "source": "",
+    "url": "insurance.html#122-cyber-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Commercial protection",
+    "name": "Crop Insurance",
+    "description": "Explore eligible crop risk coverage",
+    "documents": "Crop, land and season details",
+    "source": "",
+    "url": "insurance.html#123-crop-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Commercial protection",
+    "name": "Insurance Claim Assistance",
+    "description": "Review claim documentation and insurer process",
+    "documents": "Policy, incident records, claim correspondence",
+    "source": "",
+    "url": "insurance.html#124-insurance-claim-assistance",
+    "fee": null
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "National Scholarship Portal",
+    "description": "Discover eligible scholarship application routes",
+    "documents": "Education records, income and category proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#125-national-scholarship-portal",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "Pre-Matric Scholarship",
+    "description": "Explore school-level scholarship eligibility",
+    "documents": "School records, income proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#126-pre-matric-scholarship",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "Post-Matric Scholarship",
+    "description": "Explore post-school scholarship eligibility",
+    "documents": "Admission records, category and income proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#127-post-matric-scholarship",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "National Means-cum-Merit Scholarship",
+    "description": "Explore eligible school merit assistance",
+    "documents": "School records, examination and income proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#128-national-means-cum-merit-scholarship",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "AICTE Pragati",
+    "description": "Explore eligible girl student technical education support",
+    "documents": "Admission, income and academic records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#129-aicte-pragati",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "AICTE Saksham",
+    "description": "Explore eligible disability-related technical scholarship",
+    "documents": "Admission, disability and income proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#130-aicte-saksham",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "PM YASASVI",
+    "description": "Explore eligible OBC EBC DNT education support",
+    "documents": "Category, income, academic records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#131-pm-yasasvi",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "National Overseas Scholarship",
+    "description": "Explore eligible overseas higher education support",
+    "documents": "Admission, category, income and academic records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#132-national-overseas-scholarship",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "PM Vidyalaxmi",
+    "description": "Explore eligible higher education loan support",
+    "documents": "Admission, course and income details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#133-pm-vidyalaxmi",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "INSPIRE Scholarship",
+    "description": "Explore eligible science education support",
+    "documents": "Academic records, course details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#134-inspire-scholarship",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Students & education",
+    "name": "RTE Admission",
+    "description": "Review state-specific eligible school admission",
+    "documents": "Age, residence and income or category proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#135-rte-admission",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "Antyodaya Anna Yojana",
+    "description": "Explore food security eligibility for vulnerable households",
+    "documents": "Household and ration records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#136-antyodaya-anna-yojana",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "Priority Household Ration",
+    "description": "Explore eligible food grain entitlement",
+    "documents": "Household, residence and ration records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#137-priority-household-ration",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "PM Garib Kalyan Anna Yojana",
+    "description": "Review applicable food grain entitlement",
+    "documents": "NFSA ration records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#138-pm-garib-kalyan-anna-yojana",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "PMAY Gramin",
+    "description": "Explore eligible rural housing assistance",
+    "documents": "Household, residence and housing records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#139-pmay-gramin",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "PMAY Urban 2.0",
+    "description": "Explore eligible urban housing assistance",
+    "documents": "Income, residence and property records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#140-pmay-urban-2-0",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "PM Ujjwala",
+    "description": "Explore eligible LPG connection assistance",
+    "documents": "Household and identity records",
+    "source": "https://pmuy.gov.in/",
+    "url": "schemes.html#141-pm-ujjwala",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "National Family Benefit Scheme",
+    "description": "Explore eligible bereavement assistance",
+    "documents": "Death certificate, household and income records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#142-national-family-benefit-scheme",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "Jan Dhan Yojana",
+    "description": "Explore basic banking access",
+    "documents": "Identity and bank KYC documents",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#143-jan-dhan-yojana",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "BPL & housing",
+    "name": "PM Surya Ghar",
+    "description": "Explore rooftop solar assistance",
+    "documents": "Electricity bill, roof and consumer details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#144-pm-surya-ghar",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "Sukanya Samriddhi",
+    "description": "Explore eligible girl child savings account",
+    "documents": "Birth certificate, guardian KYC",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#145-sukanya-samriddhi",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "PM Matru Vandana",
+    "description": "Explore eligible maternity assistance",
+    "documents": "Pregnancy and beneficiary records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#146-pm-matru-vandana",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "Janani Suraksha",
+    "description": "Explore eligible institutional delivery support",
+    "documents": "Maternal health and eligibility records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#147-janani-suraksha",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "Mission Shakti",
+    "description": "Explore women safety and empowerment services",
+    "documents": "Service-specific eligibility records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#148-mission-shakti",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "Widow Pension",
+    "description": "Explore state-specific pension eligibility",
+    "documents": "Death certificate, income and residence proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#149-widow-pension",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "Old Age Pension",
+    "description": "Explore eligible senior pension assistance",
+    "documents": "Age, income and residence proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#150-old-age-pension",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "Ayushman Vay Vandana",
+    "description": "Explore eligible 70-plus healthcare enrolment",
+    "documents": "Age and identity proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#151-ayushman-vay-vandana",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "Senior Citizen Savings Scheme",
+    "description": "Explore eligible retirement savings account",
+    "documents": "Age and KYC records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#152-senior-citizen-savings-scheme",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Women & seniors",
+    "name": "Rashtriya Vayoshri",
+    "description": "Explore eligible assistive device support",
+    "documents": "Age, income and assessment records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#153-rashtriya-vayoshri",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "PM KISAN",
+    "description": "Explore eligible farmer income support",
+    "documents": "Land records, identity, bank details",
+    "source": "https://pmkisan.gov.in/",
+    "url": "schemes.html#154-pm-kisan",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "PM Fasal Bima",
+    "description": "Explore eligible crop insurance enrolment",
+    "documents": "Crop, land and season records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#155-pm-fasal-bima",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "PM KUSUM",
+    "description": "Explore agricultural solar support",
+    "documents": "Land, pump and state eligibility records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#156-pm-kusum",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "Soil Health Card",
+    "description": "Explore soil testing services",
+    "documents": "Farm and soil sample details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#157-soil-health-card",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "Agriculture Infrastructure Fund",
+    "description": "Explore eligible agricultural infrastructure financing",
+    "documents": "Project report, entity records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#158-agriculture-infrastructure-fund",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "PM Kaushal Vikas",
+    "description": "Explore skill training opportunities",
+    "documents": "Identity, education and course eligibility",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#159-pm-kaushal-vikas",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "National Career Service",
+    "description": "Explore employment registration and job services",
+    "documents": "Education and experience details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#160-national-career-service",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "Apprenticeship Schemes",
+    "description": "Explore eligible training placements",
+    "documents": "Education, age and training details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#161-apprenticeship-schemes",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "e-Shram",
+    "description": "Explore unorganised worker registration",
+    "documents": "Occupation, identity and bank details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#162-e-shram",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "PM Shram Yogi Maandhan",
+    "description": "Explore eligible contributory worker pension",
+    "documents": "Age, income and occupation records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#163-pm-shram-yogi-maandhan",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "BOCW Welfare",
+    "description": "Explore state construction worker benefits",
+    "documents": "Work history, labour registration",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#164-bocw-welfare",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Farmers & workers",
+    "name": "PM SVANidhi",
+    "description": "Explore eligible street vendor credit",
+    "documents": "Vendor identification and lender documents",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#165-pm-svanidhi",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "Ayushman Bharat",
+    "description": "Explore eligible hospitalisation coverage",
+    "documents": "Household and identity records",
+    "source": "https://pmjay.gov.in/",
+    "url": "schemes.html#166-ayushman-bharat",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "UDID",
+    "description": "Explore disability identification application",
+    "documents": "Disability assessment and identity records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#167-udid",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "Disability Pension",
+    "description": "Explore state-specific pension eligibility",
+    "documents": "Disability, income and residence records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#168-disability-pension",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "ADIP",
+    "description": "Explore eligible assistive device support",
+    "documents": "Disability assessment and income proof",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#169-adip",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "PM Vishwakarma",
+    "description": "Explore eligible traditional artisan support",
+    "documents": "Occupation, identity and eligibility records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#170-pm-vishwakarma",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "Startup India",
+    "description": "Explore eligible startup recognition",
+    "documents": "Entity registration, innovation details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#171-startup-india",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "CGTMSE",
+    "description": "Explore lender-mediated credit guarantee support",
+    "documents": "Enterprise and lender records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#172-cgtmse",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "PMFME",
+    "description": "Explore eligible micro food processing support",
+    "documents": "Business and project records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#173-pmfme",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "State Schemes",
+    "description": "Discover state-specific welfare programmes",
+    "documents": "Domicile, category and scheme-specific records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#174-state-schemes",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Health, inclusion & enterprise",
+    "name": "NRI Schemes",
+    "description": "Discover overseas Indian programmes with separate eligibility",
+    "documents": "Citizenship, residence and programme records",
+    "source": "https://www.mea.gov.in/",
+    "url": "schemes.html#175-nri-schemes",
+    "fee": 0
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "PAN Card",
+    "description": "Assist new PAN or correction application",
+    "documents": "Identity, address and date of birth proof",
+    "source": "https://www.incometax.gov.in/",
+    "url": "digital.html#176-pan-card",
+    "fee": 199
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Aadhaar Guidance",
+    "description": "Guide official enrolment or update routes",
+    "documents": "UIDAI-prescribed identity and address proof",
+    "source": "https://uidai.gov.in/",
+    "url": "digital.html#177-aadhaar-guidance",
+    "fee": 0
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Passport",
+    "description": "Guide fresh or renewal application",
+    "documents": "Identity, address and existing passport if applicable",
+    "source": "https://www.passportindia.gov.in/",
+    "url": "digital.html#178-passport",
+    "fee": 499
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Voter ID",
+    "description": "Guide electoral registration or correction",
+    "documents": "Age, citizenship and residence proof",
+    "source": "",
+    "url": "digital.html#179-voter-id",
+    "fee": 149
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Ration Card",
+    "description": "Guide household ration card application or update",
+    "documents": "Household and residence records",
+    "source": "",
+    "url": "digital.html#180-ration-card",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Driving Licence",
+    "description": "Guide learner or driving licence application",
+    "documents": "Age, address and applicable test records",
+    "source": "",
+    "url": "digital.html#181-driving-licence",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Vehicle RC",
+    "description": "Guide registration transfer or correction",
+    "documents": "RC, insurance, ownership documents",
+    "source": "",
+    "url": "digital.html#182-vehicle-rc",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Birth Certificate",
+    "description": "Guide birth registration or correction",
+    "documents": "Birth records, parent details",
+    "source": "",
+    "url": "digital.html#183-birth-certificate",
+    "fee": 299
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Death Certificate",
+    "description": "Guide death registration application",
+    "documents": "Death records, informant details",
+    "source": "",
+    "url": "digital.html#184-death-certificate",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Marriage Certificate",
+    "description": "Guide marriage registration requirements",
+    "documents": "Marriage evidence, identity and witnesses",
+    "source": "",
+    "url": "digital.html#185-marriage-certificate",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Income Certificate",
+    "description": "Guide state income certificate application",
+    "documents": "Income and residence evidence",
+    "source": "",
+    "url": "digital.html#186-income-certificate",
+    "fee": 199
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Caste Certificate",
+    "description": "Guide eligible category certificate application",
+    "documents": "Family category and residence records",
+    "source": "",
+    "url": "digital.html#187-caste-certificate",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Domicile Certificate",
+    "description": "Guide state residence certification",
+    "documents": "Residence history and identity proof",
+    "source": "",
+    "url": "digital.html#188-domicile-certificate",
+    "fee": 199
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "EWS Certificate",
+    "description": "Guide eligible income and asset certification",
+    "documents": "Income, assets and residence records",
+    "source": "",
+    "url": "digital.html#189-ews-certificate",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity & civil records",
+    "name": "Police Verification",
+    "description": "Guide official verification application",
+    "documents": "Identity, address and purpose",
+    "source": "",
+    "url": "digital.html#190-police-verification",
+    "fee": 299
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "EPFO",
+    "description": "Guide UAN, transfer and eligible claim processes",
+    "documents": "UAN, employment and KYC records",
+    "source": "",
+    "url": "digital.html#191-epfo",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "ESIC",
+    "description": "Guide employee benefit and registration processes",
+    "documents": "Insurance number, employment records",
+    "source": "",
+    "url": "digital.html#192-esic",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "Pension",
+    "description": "Guide pension application and status routes",
+    "documents": "Age, employment or eligibility records",
+    "source": "",
+    "url": "digital.html#193-pension",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "Jeevan Pramaan",
+    "description": "Guide digital life certificate process",
+    "documents": "Pension details, prescribed authentication",
+    "source": "",
+    "url": "digital.html#194-jeevan-pramaan",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "DigiLocker",
+    "description": "Guide access to issued digital documents",
+    "documents": "Registered account and issuer details",
+    "source": "https://www.digilocker.gov.in/",
+    "url": "digital.html#195-digilocker",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "UMANG",
+    "description": "Guide access to participating government services",
+    "documents": "Service-specific account and documents",
+    "source": "https://web.umang.gov.in/",
+    "url": "digital.html#196-umang",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "RTI",
+    "description": "Assist drafting information requests",
+    "documents": "Public authority and information sought",
+    "source": "",
+    "url": "digital.html#197-rti",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "Government Grievance",
+    "description": "Assist drafting public grievance submission",
+    "documents": "Issue chronology, department correspondence",
+    "source": "https://pgportal.gov.in/",
+    "url": "digital.html#198-government-grievance",
+    "fee": 499
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "Land Records",
+    "description": "Guide official land record retrieval",
+    "documents": "Village, survey or plot identifiers",
+    "source": "",
+    "url": "digital.html#199-land-records",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "Property Mutation",
+    "description": "Guide ownership record update process",
+    "documents": "Registered deed, property records",
+    "source": "",
+    "url": "digital.html#200-property-mutation",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "ABHA Card",
+    "description": "Guide digital health account creation",
+    "documents": "Eligible identity and consent",
+    "source": "",
+    "url": "digital.html#201-abha-card",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "Employment Exchange",
+    "description": "Guide job seeker registration",
+    "documents": "Education, residence and experience records",
+    "source": "",
+    "url": "digital.html#202-employment-exchange",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment & public services",
+    "name": "Government Exam Forms",
+    "description": "Guide application requirements and deadlines",
+    "documents": "Exam notification, education records",
+    "source": "",
+    "url": "digital.html#203-government-exam-forms",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business registrations",
+    "name": "Udyam",
+    "description": "Guide official MSME registration",
+    "documents": "PAN, enterprise and applicable GST details",
+    "source": "https://udyamregistration.gov.in/",
+    "url": "digital.html#204-udyam",
+    "fee": 199
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business registrations",
+    "name": "FSSAI",
+    "description": "Guide food business registration or licence",
+    "documents": "Business activity, premises and food category",
+    "source": "",
+    "url": "digital.html#205-fssai",
+    "fee": 499
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business registrations",
+    "name": "IEC",
+    "description": "Guide import export code application",
+    "documents": "PAN, business and bank records",
+    "source": "",
+    "url": "digital.html#206-iec",
+    "fee": 999
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business registrations",
+    "name": "Trade Licence",
+    "description": "Guide local business licence application",
+    "documents": "Premises, activity and municipal requirements",
+    "source": "",
+    "url": "digital.html#207-trade-licence",
+    "fee": 999
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business registrations",
+    "name": "Shop & Establishment",
+    "description": "Guide state establishment registration",
+    "documents": "Business address, employee and owner details",
+    "source": "",
+    "url": "digital.html#208-shop-establishment",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business registrations",
+    "name": "GeM Registration",
+    "description": "Guide eligible government marketplace registration",
+    "documents": "Entity, tax and bank records",
+    "source": "",
+    "url": "digital.html#209-gem-registration",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Tax, legal & banking",
+    "name": "NRI Tax Filing",
+    "description": "Review Indian taxable income and return requirements",
+    "documents": "Travel history, Indian income and tax records",
+    "source": "",
+    "url": "nri.html#210-nri-tax-filing",
+    "fee": 2999
+  },
+  {
+    "department": "NRI Services",
+    "group": "Tax, legal & banking",
+    "name": "DTAA Advisory",
+    "description": "Coordinate double taxation treaty review",
+    "documents": "Tax residence certificate, foreign and Indian income",
+    "source": "",
+    "url": "nri.html#211-dtaa-advisory",
+    "fee": 4999
+  },
+  {
+    "department": "NRI Services",
+    "group": "Tax, legal & banking",
+    "name": "Foreign Tax Credit",
+    "description": "Review applicable credit and reporting requirements",
+    "documents": "Foreign tax evidence, income records",
+    "source": "",
+    "url": "nri.html#212-foreign-tax-credit",
+    "fee": 2499
+  },
+  {
+    "department": "NRI Services",
+    "group": "Tax, legal & banking",
+    "name": "Form 15CA & 15CB",
+    "description": "Coordinate applicable remittance documentation",
+    "documents": "Remittance purpose, tax records, recipient details",
+    "source": "",
+    "url": "nri.html#213-form-15ca-15cb",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Tax, legal & banking",
+    "name": "NRE NRO Banking Guidance",
+    "description": "Guide bank account documentation",
+    "documents": "Passport, overseas residence and bank KYC",
+    "source": "",
+    "url": "nri.html#214-nre-nro-banking-guidance",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Tax, legal & banking",
+    "name": "Repatriation Guidance",
+    "description": "Review applicable bank and tax documentation",
+    "documents": "Source of funds, bank and tax records",
+    "source": "",
+    "url": "nri.html#215-repatriation-guidance",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Tax, legal & banking",
+    "name": "NRI Property Assistance",
+    "description": "Coordinate Indian property transaction review",
+    "documents": "Title deeds, passport, transaction records",
+    "source": "",
+    "url": "nri.html#216-nri-property-assistance",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Tax, legal & banking",
+    "name": "NRI Inheritance",
+    "description": "Coordinate estate and succession advice",
+    "documents": "Death certificate, will, relationship evidence",
+    "source": "",
+    "url": "nri.html#217-nri-inheritance",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "OCI",
+    "description": "Guide OCI application or miscellaneous services",
+    "documents": "Passport, ancestry and eligibility records",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#218-oci",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "Apostille",
+    "description": "Guide official document authentication route",
+    "documents": "Original document, issuing authority details",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#219-apostille",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "Passport Renewal Abroad",
+    "description": "Guide mission-specific renewal requirements",
+    "documents": "Existing passport, residence proof",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#220-passport-renewal-abroad",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "Police Clearance Certificate",
+    "description": "Guide consular or passport PCC process",
+    "documents": "Passport, address and purpose",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#221-police-clearance-certificate",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "MADAD",
+    "description": "Guide consular grievance submission",
+    "documents": "Passport, mission and issue details",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#222-madad",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "SPDC Scholarship",
+    "description": "Explore eligible diaspora education assistance",
+    "documents": "Citizenship or diaspora status, academic records",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#223-spdc-scholarship",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "DASA Admission",
+    "description": "Explore eligible overseas student admission route",
+    "documents": "Academic and citizenship or residence records",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#224-dasa-admission",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "Know India Programme",
+    "description": "Explore eligible diaspora youth programme",
+    "documents": "Age, diaspora and programme records",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#225-know-india-programme",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "Overseas Employment eMigrate",
+    "description": "Guide official emigration services",
+    "documents": "Passport, employment and emigration records",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#226-overseas-employment-emigrate",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "Pravasi Bharatiya Bima",
+    "description": "Explore eligible emigrant worker insurance",
+    "documents": "Passport, employment and emigration details",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#227-pravasi-bharatiya-bima",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular & diaspora",
+    "name": "NRI Voter Registration",
+    "description": "Guide eligible overseas Indian voter enrolment",
+    "documents": "Indian passport, overseas address",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#228-nri-voter-registration",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Additional assistance",
+    "name": "ITR Filing",
+    "description": "Prepare the applicable income tax return after reviewing income sources, tax credits and filing history",
+    "documents": "Income statements, AIS, Form 26AS, prior return",
+    "source": "",
+    "url": "tax.html#229-itr-filing",
+    "fee": 599
+  },
+  {
+    "department": "Insurance",
+    "group": "Additional assistance",
+    "name": "Accident Insurance",
+    "description": "Review accidental death and disability protection and policy exclusions",
+    "documents": "Age, occupation, existing cover",
+    "source": "",
+    "url": "insurance.html#230-accident-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "Student Scholarships",
+    "description": "Identify scholarships by education level, domicile and household income",
+    "documents": "Admission proof, marksheets, income certificate",
+    "source": "https://scholarships.gov.in/",
+    "url": "schemes.html#231-student-scholarships",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "BPL Welfare",
+    "description": "Identify food, housing and health benefits for eligible low-income households",
+    "documents": "Ration card, household income and residence records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#232-bpl-welfare",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "Women and Child",
+    "description": "Explore maternity, child nutrition and women welfare programmes",
+    "documents": "Age, residence, household and maternity records as applicable",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#233-women-and-child",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "Senior Citizens",
+    "description": "Identify pension, health and assistive-device programmes for older adults",
+    "documents": "Age proof, residence and income records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#234-senior-citizens",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "Farmers",
+    "description": "Explore agricultural income support, crop insurance and farm credit",
+    "documents": "Land or tenancy records, crop details, bank records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#235-farmers",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "Employment",
+    "description": "Find job registration, skill training and apprenticeship programmes",
+    "documents": "Education records, age proof, employment history",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#236-employment",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "Disability Welfare",
+    "description": "Explore disability identification, pension and assistive-device support",
+    "documents": "Disability certificate, age and residence records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#237-disability-welfare",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "SC ST OBC EWS Welfare",
+    "description": "Identify category-specific education and livelihood benefits",
+    "documents": "Applicable category certificate, income and residence records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#238-sc-st-obc-ews-welfare",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "Healthcare",
+    "description": "Explore public health coverage and medical assistance programmes",
+    "documents": "Household eligibility records, age and medical documents as applicable",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#239-healthcare",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "Housing",
+    "description": "Identify rural or urban housing assistance based on residence and household status",
+    "documents": "Residence, household income and property ownership records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#240-housing",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Additional assistance",
+    "name": "PMAY",
+    "description": "Compare rural and urban housing assistance routes under PMAY",
+    "documents": "Residence, household income and housing ownership records",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#241-pmay",
+    "fee": 0
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Additional assistance",
+    "name": "OCI",
+    "description": "Review OCI registration or miscellaneous service requirements",
+    "documents": "Foreign passport, Indian origin evidence, existing OCI if applicable",
+    "source": "",
+    "url": "digital.html#242-oci",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Additional assistance",
+    "name": "Apostille",
+    "description": "Identify apostille or attestation route for documents intended for overseas use",
+    "documents": "Original document, issuing authority and destination country",
+    "source": "",
+    "url": "digital.html#243-apostille",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Trading taxation",
+    "name": "F&O Tax Filing",
+    "description": "Review derivatives turnover, profit or loss and applicable audit requirements",
+    "documents": "Broker tax P&L, trade ledger, expense records",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#244-f-o-tax-filing",
+    "fee": 3999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Trading taxation",
+    "name": "Intraday Trading Tax",
+    "description": "Review speculative trading results and loss reporting",
+    "documents": "Broker ledger, trade summary, expense records",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#245-intraday-trading-tax",
+    "fee": 3999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Trading taxation",
+    "name": "Foreign Assets Reporting",
+    "description": "Review overseas assets and applicable disclosure schedules",
+    "documents": "Foreign account statements, residency details",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#246-foreign-assets-reporting",
+    "fee": 3999
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Trading taxation",
+    "name": "Loss Carry Forward Review",
+    "description": "Review eligible losses and filing history",
+    "documents": "Prior ITR acknowledgements, loss schedules",
+    "source": "https://www.incometax.gov.in/",
+    "url": "tax.html#247-loss-carry-forward-review",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST return types",
+    "name": "GSTR-1 Filing",
+    "description": "Prepare outward supply reporting",
+    "documents": "Sales invoices, credit notes, HSN summary",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#248-gstr-1-filing",
+    "fee": 499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST return types",
+    "name": "GSTR-3B Filing",
+    "description": "Reconcile tax liability and eligible input credit",
+    "documents": "Sales register, purchase register, GSTR-2B",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#249-gstr-3b-filing",
+    "fee": 499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST return types",
+    "name": "QRMP & IFF Assistance",
+    "description": "Review quarterly filing and invoice reporting options",
+    "documents": "GSTIN, turnover, filing history",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#250-qrmp-iff-assistance",
+    "fee": 1499
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST return types",
+    "name": "GSTR-2B Reconciliation",
+    "description": "Compare supplier invoices with available credit records",
+    "documents": "Purchase register, GSTR-2B",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#251-gstr-2b-reconciliation",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST return types",
+    "name": "GSTR-9C Reconciliation",
+    "description": "Review applicability and annual reconciliation",
+    "documents": "Annual accounts, GST returns, reconciliation records",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#252-gstr-9c-reconciliation",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "GST return types",
+    "name": "GST Composition Returns",
+    "description": "Review composition scheme filings and payments",
+    "documents": "Turnover records, CMP-08 history",
+    "source": "https://www.gst.gov.in/",
+    "url": "tax.html#253-gst-composition-returns",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate filings",
+    "name": "AOC-4 Filing",
+    "description": "Coordinate financial statement filing",
+    "documents": "Signed financial statements, board approvals",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#254-aoc-4-filing",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate filings",
+    "name": "MGT-7 Annual Return",
+    "description": "Coordinate annual company return preparation",
+    "documents": "Shareholding records, director details",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#255-mgt-7-annual-return",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate filings",
+    "name": "LLP Form 8",
+    "description": "Coordinate statement of account and solvency filing",
+    "documents": "LLP accounts, partner details",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#256-llp-form-8",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate filings",
+    "name": "LLP Form 11",
+    "description": "Coordinate annual LLP return",
+    "documents": "Partner details, contribution records",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#257-llp-form-11",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate filings",
+    "name": "Registered Office Change",
+    "description": "Review company address change filings",
+    "documents": "Address proof, board resolution",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#258-registered-office-change",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate filings",
+    "name": "Director Appointment & Resignation",
+    "description": "Coordinate director change documentation",
+    "documents": "Consent, DIN, board resolution",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#259-director-appointment-resignation",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate filings",
+    "name": "Share Capital Change",
+    "description": "Review capital alteration documentation",
+    "documents": "Capital structure, resolutions",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#260-share-capital-change",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Corporate filings",
+    "name": "Section 8 Company Setup",
+    "description": "Review nonprofit company formation requirements",
+    "documents": "Objects, promoter details, proposed constitution",
+    "source": "https://www.mca.gov.in/",
+    "url": "tax.html#261-section-8-company-setup",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Business licences",
+    "name": "Sole Proprietorship Setup",
+    "description": "Identify relevant registrations for a sole owner",
+    "documents": "Business activity, address proof",
+    "source": "https://www.india.gov.in/",
+    "url": "tax.html#262-sole-proprietorship-setup",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Business licences",
+    "name": "Digital Signature Certificate Guidance",
+    "description": "Coordinate application with licensed certifying authority",
+    "documents": "Identity proof, applicant details",
+    "source": "https://www.india.gov.in/",
+    "url": "tax.html#263-digital-signature-certificate-guidance",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Business licences",
+    "name": "Professional Tax Registration",
+    "description": "Review state-specific employer and professional tax requirements",
+    "documents": "State, payroll records",
+    "source": "https://www.india.gov.in/",
+    "url": "tax.html#264-professional-tax-registration",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Business licences",
+    "name": "Legal Metrology Registration",
+    "description": "Review packaged goods compliance and applicable registration",
+    "documents": "Product labels, business details",
+    "source": "https://www.india.gov.in/",
+    "url": "tax.html#265-legal-metrology-registration",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Business licences",
+    "name": "Pollution Consent Guidance",
+    "description": "Identify applicable state pollution control approvals",
+    "documents": "Activity details, premises, machinery list",
+    "source": "https://www.india.gov.in/",
+    "url": "tax.html#266-pollution-consent-guidance",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Business licences",
+    "name": "Import Export Compliance",
+    "description": "Review trade documentation and registration needs",
+    "documents": "IEC, invoices, shipping records",
+    "source": "https://www.india.gov.in/",
+    "url": "tax.html#267-import-export-compliance",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Payroll compliance",
+    "name": "Employer PF Registration",
+    "description": "Review employer provident fund registration requirements",
+    "documents": "Employee count, establishment details",
+    "source": "https://www.epfindia.gov.in/",
+    "url": "tax.html#268-employer-pf-registration",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Payroll compliance",
+    "name": "PF Return Assistance",
+    "description": "Reconcile employee contributions and monthly records",
+    "documents": "Payroll register, UAN records",
+    "source": "https://www.epfindia.gov.in/",
+    "url": "tax.html#269-pf-return-assistance",
+    "fee": null
+  },
+  {
+    "department": "CA & Taxation",
+    "group": "Payroll compliance",
+    "name": "Employer ESI Registration",
+    "description": "Review employer insurance registration applicability",
+    "documents": "Employee wages, establishment details",
+    "source": "https://www.esic.gov.in/",
+    "url": "tax.html#270-employer-esi-registration",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Intellectual property",
+    "name": "Trademark Search",
+    "description": "Review similar marks before professional filing advice",
+    "documents": "Proposed mark, goods and services",
+    "source": "https://ipindia.gov.in/",
+    "url": "legal.html#271-trademark-search",
+    "fee": 499
+  },
+  {
+    "department": "Legal Services",
+    "group": "Intellectual property",
+    "name": "Trademark Objection Response",
+    "description": "Coordinate professional review of examination report",
+    "documents": "Application number, examination report",
+    "source": "https://ipindia.gov.in/",
+    "url": "legal.html#272-trademark-objection-response",
+    "fee": 1999
+  },
+  {
+    "department": "Legal Services",
+    "group": "Intellectual property",
+    "name": "Trademark Renewal",
+    "description": "Review renewal deadline and ownership records",
+    "documents": "Registration certificate, proprietor details",
+    "source": "https://ipindia.gov.in/",
+    "url": "legal.html#273-trademark-renewal",
+    "fee": 1999
+  },
+  {
+    "department": "Legal Services",
+    "group": "Intellectual property",
+    "name": "Trademark Opposition",
+    "description": "Coordinate independent legal advice on opposition",
+    "documents": "Notice, application records",
+    "source": "https://ipindia.gov.in/",
+    "url": "legal.html#274-trademark-opposition",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Business documentation",
+    "name": "Founders Agreement",
+    "description": "Coordinate independent drafting advice on founder rights",
+    "documents": "Founder details, equity arrangements",
+    "source": "https://www.india.gov.in/",
+    "url": "legal.html#275-founders-agreement",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Business documentation",
+    "name": "Non Disclosure Agreement",
+    "description": "Review confidentiality requirements with counsel",
+    "documents": "Parties, information scope",
+    "source": "https://www.india.gov.in/",
+    "url": "legal.html#276-non-disclosure-agreement",
+    "fee": 999
+  },
+  {
+    "department": "Legal Services",
+    "group": "Business documentation",
+    "name": "Vendor Agreement",
+    "description": "Coordinate review of commercial obligations",
+    "documents": "Scope, payment terms, parties",
+    "source": "https://www.india.gov.in/",
+    "url": "legal.html#277-vendor-agreement",
+    "fee": 1999
+  },
+  {
+    "department": "Legal Services",
+    "group": "Business documentation",
+    "name": "Employment Contract",
+    "description": "Coordinate review of employment terms",
+    "documents": "Role, remuneration, policies",
+    "source": "https://www.india.gov.in/",
+    "url": "legal.html#278-employment-contract",
+    "fee": 1499
+  },
+  {
+    "department": "Legal Services",
+    "group": "Business documentation",
+    "name": "Privacy Policy Review",
+    "description": "Coordinate review of data collection and privacy obligations",
+    "documents": "Data inventory, website policies",
+    "source": "https://www.india.gov.in/",
+    "url": "legal.html#279-privacy-policy-review",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Business documentation",
+    "name": "Terms of Service Review",
+    "description": "Coordinate review of online service terms",
+    "documents": "Service model, cancellation terms",
+    "source": "https://www.india.gov.in/",
+    "url": "legal.html#280-terms-of-service-review",
+    "fee": null
+  },
+  {
+    "department": "Legal Services",
+    "group": "Dispute guidance",
+    "name": "Legal Aid Guidance",
+    "description": "Identify official legal aid channels and eligibility information",
+    "documents": "Case summary, eligibility details",
+    "source": "https://nalsa.gov.in/",
+    "url": "legal.html#281-legal-aid-guidance",
+    "fee": 0
+  },
+  {
+    "department": "Legal Services",
+    "group": "Dispute guidance",
+    "name": "Mediation Guidance",
+    "description": "Explain available dispute resolution channels",
+    "documents": "Dispute summary, relevant agreements",
+    "source": "https://nalsa.gov.in/",
+    "url": "legal.html#282-mediation-guidance",
+    "fee": null
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business borrowing",
+    "name": "Equipment Finance",
+    "description": "Prepare borrowing requirement for equipment purchase",
+    "documents": "Quotation, financial statements",
+    "source": "https://www.rbi.org.in/",
+    "url": "loans.html#283-equipment-finance",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business borrowing",
+    "name": "Commercial Vehicle Finance",
+    "description": "Prepare vehicle funding enquiry for regulated lenders",
+    "documents": "Vehicle quotation, income records",
+    "source": "https://www.rbi.org.in/",
+    "url": "loans.html#284-commercial-vehicle-finance",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business borrowing",
+    "name": "Loan Against Fixed Deposit",
+    "description": "Review deposit-backed borrowing options with bank",
+    "documents": "Deposit details, funding requirement",
+    "source": "https://www.rbi.org.in/",
+    "url": "loans.html#285-loan-against-fixed-deposit",
+    "fee": 0
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business borrowing",
+    "name": "Loan Restructuring Guidance",
+    "description": "Prepare repayment difficulty summary for lender discussion",
+    "documents": "Loan statements, cash flow records",
+    "source": "https://www.rbi.org.in/",
+    "url": "loans.html#286-loan-restructuring-guidance",
+    "fee": null
+  },
+  {
+    "department": "Loans & Finance",
+    "group": "Business borrowing",
+    "name": "Loan Grievance Guidance",
+    "description": "Identify lender complaint and escalation channels",
+    "documents": "Complaint reference, loan statement",
+    "source": "https://www.rbi.org.in/",
+    "url": "loans.html#287-loan-grievance-guidance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Policy servicing",
+    "name": "Policy Renewal Guidance",
+    "description": "Review renewal dates and policy details with authorised provider",
+    "documents": "Policy schedule, renewal notice",
+    "source": "https://irdai.gov.in/",
+    "url": "insurance.html#288-policy-renewal-guidance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Policy servicing",
+    "name": "Policy Nominee Update",
+    "description": "Guide policyholder to insurer nomination process",
+    "documents": "Policy number, nominee details",
+    "source": "https://irdai.gov.in/",
+    "url": "insurance.html#289-policy-nominee-update",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Policy servicing",
+    "name": "Insurance Grievance Guidance",
+    "description": "Identify insurer complaint and escalation routes",
+    "documents": "Policy, complaint reference",
+    "source": "https://irdai.gov.in/",
+    "url": "insurance.html#290-insurance-grievance-guidance",
+    "fee": null
+  },
+  {
+    "department": "Insurance",
+    "group": "Policy servicing",
+    "name": "Cashless Claim Guidance",
+    "description": "Review insurer network and claim documentation",
+    "documents": "Policy schedule, hospital estimate",
+    "source": "https://irdai.gov.in/",
+    "url": "insurance.html#291-cashless-claim-guidance",
+    "fee": null
+  },
+  {
+    "department": "Insurance",
+    "group": "Policy servicing",
+    "name": "Group Health Insurance",
+    "description": "Coordinate employer coverage enquiry with authorised partner",
+    "documents": "Employee count, coverage needs",
+    "source": "https://irdai.gov.in/",
+    "url": "insurance.html#292-group-health-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Policy servicing",
+    "name": "Group Term Insurance",
+    "description": "Coordinate employer life cover enquiry",
+    "documents": "Employee count, coverage requirements",
+    "source": "https://irdai.gov.in/",
+    "url": "insurance.html#293-group-term-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Insurance",
+    "group": "Policy servicing",
+    "name": "Public Liability Insurance",
+    "description": "Coordinate business liability coverage enquiry",
+    "documents": "Business activity, risk details",
+    "source": "https://irdai.gov.in/",
+    "url": "insurance.html#294-public-liability-insurance",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Social security",
+    "name": "Atal Pension Yojana",
+    "description": "Explore pension scheme eligibility and official enrolment routes",
+    "documents": "Age, bank account eligibility",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#295-atal-pension-yojana",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Social security",
+    "name": "PM Jeevan Jyoti Bima Yojana",
+    "description": "Explore official life cover scheme information",
+    "documents": "Age, bank account eligibility",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#296-pm-jeevan-jyoti-bima-yojana",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Social security",
+    "name": "PM Suraksha Bima Yojana",
+    "description": "Explore official accident cover scheme information",
+    "documents": "Age, bank account eligibility",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#297-pm-suraksha-bima-yojana",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Social security",
+    "name": "National Social Assistance Programme",
+    "description": "Explore social pension and family assistance programmes",
+    "documents": "Age, household eligibility, state",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#298-national-social-assistance-programme",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Skills and enterprise",
+    "name": "National Apprenticeship Promotion Scheme",
+    "description": "Explore apprenticeship opportunities and applicable support",
+    "documents": "Education, training interests",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#299-national-apprenticeship-promotion-scheme",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Skills and enterprise",
+    "name": "DAY-NRLM",
+    "description": "Explore rural livelihood and self-help group support",
+    "documents": "Residence, group details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#300-day-nrlm",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Skills and enterprise",
+    "name": "DAY-NULM",
+    "description": "Explore urban livelihood support and local availability",
+    "documents": "Residence, occupation",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#301-day-nulm",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Skills and enterprise",
+    "name": "Stand Up India Guidance",
+    "description": "Check current official enterprise financing programme availability",
+    "documents": "Business plan, applicant eligibility",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#302-stand-up-india-guidance",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Skills and enterprise",
+    "name": "Skill India Training",
+    "description": "Explore training programmes and enrolment routes",
+    "documents": "Education, preferred skill",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#303-skill-india-training",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Education and welfare",
+    "name": "Delhi Student Financial Assistance",
+    "description": "Explore Delhi-specific education assistance options",
+    "documents": "Residence, institution, income eligibility",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#304-delhi-student-financial-assistance",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Education and welfare",
+    "name": "Delhi Pension Schemes",
+    "description": "Explore state-specific pension programmes",
+    "documents": "Age, residence, income eligibility",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#305-delhi-pension-schemes",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Education and welfare",
+    "name": "State Disability Assistance",
+    "description": "Explore state-level disability support programmes",
+    "documents": "Disability certificate, residence",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#306-state-disability-assistance",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Education and welfare",
+    "name": "State Marriage Assistance",
+    "description": "Explore state-specific marriage assistance eligibility",
+    "documents": "Residence, household eligibility",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#307-state-marriage-assistance",
+    "fee": 0
+  },
+  {
+    "department": "Government Schemes",
+    "group": "Education and welfare",
+    "name": "State Labour Welfare Scholarships",
+    "description": "Explore education benefits for eligible worker families",
+    "documents": "Worker registration, student details",
+    "source": "https://www.myscheme.gov.in/",
+    "url": "schemes.html#308-state-labour-welfare-scholarships",
+    "fee": 0
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity and records",
+    "name": "Aadhaar Address Update Guidance",
+    "description": "Explain official address update routes and document options",
+    "documents": "Address proof, Aadhaar details",
+    "source": "https://www.uidai.gov.in/",
+    "url": "digital.html#309-aadhaar-address-update-guidance",
+    "fee": 0
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity and records",
+    "name": "Aadhaar Mobile Update Guidance",
+    "description": "Locate official enrolment centre process",
+    "documents": "Aadhaar details, centre appointment",
+    "source": "https://www.uidai.gov.in/",
+    "url": "digital.html#310-aadhaar-mobile-update-guidance",
+    "fee": 0
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity and records",
+    "name": "PAN Correction Guidance",
+    "description": "Identify official PAN correction application routes",
+    "documents": "PAN, correction proof",
+    "source": "https://www.incometax.gov.in/",
+    "url": "digital.html#311-pan-correction-guidance",
+    "fee": 199
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Identity and records",
+    "name": "PAN Aadhaar Linking Guidance",
+    "description": "Check official linking status and applicable requirements",
+    "documents": "PAN, Aadhaar status",
+    "source": "https://www.incometax.gov.in/",
+    "url": "digital.html#312-pan-aadhaar-linking-guidance",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment and pension",
+    "name": "UAN Activation Guidance",
+    "description": "Guide member to official UAN activation process",
+    "documents": "UAN, registered mobile access",
+    "source": "https://www.epfindia.gov.in/",
+    "url": "digital.html#313-uan-activation-guidance",
+    "fee": 199
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment and pension",
+    "name": "PF Transfer Guidance",
+    "description": "Review transfer process between eligible member accounts",
+    "documents": "UAN, employment history",
+    "source": "https://www.epfindia.gov.in/",
+    "url": "digital.html#314-pf-transfer-guidance",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment and pension",
+    "name": "PF Withdrawal Guidance",
+    "description": "Review official claim options and eligibility",
+    "documents": "UAN, employment status",
+    "source": "https://www.epfindia.gov.in/",
+    "url": "digital.html#315-pf-withdrawal-guidance",
+    "fee": 499
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Employment and pension",
+    "name": "EPFO KYC Guidance",
+    "description": "Explain member KYC update workflow",
+    "documents": "UAN, identity and bank details",
+    "source": "https://www.epfindia.gov.in/",
+    "url": "digital.html#316-epfo-kyc-guidance",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Citizen applications",
+    "name": "Utility Bill Guidance",
+    "description": "Locate official utility payment channels",
+    "documents": "Consumer number, bill",
+    "source": "https://web.umang.gov.in/",
+    "url": "digital.html#317-utility-bill-guidance",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Citizen applications",
+    "name": "Government Application Status",
+    "description": "Identify relevant official application tracking route",
+    "documents": "Application reference, department",
+    "source": "https://web.umang.gov.in/",
+    "url": "digital.html#318-government-application-status",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Citizen applications",
+    "name": "Duplicate Certificate Guidance",
+    "description": "Identify issuing authority and replacement process",
+    "documents": "Original record reference, identity proof",
+    "source": "https://web.umang.gov.in/",
+    "url": "digital.html#319-duplicate-certificate-guidance",
+    "fee": null
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business enablement",
+    "name": "GeM Seller Onboarding",
+    "description": "Review seller profile and catalogue requirements",
+    "documents": "Business registration, product details",
+    "source": "https://www.gem.gov.in/",
+    "url": "digital.html#320-gem-seller-onboarding",
+    "fee": 1499
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business enablement",
+    "name": "Marketplace Seller Onboarding",
+    "description": "Prepare business records for online marketplace registration",
+    "documents": "GST status, product catalogue, bank details",
+    "source": "https://www.india.gov.in/",
+    "url": "digital.html#321-marketplace-seller-onboarding",
+    "fee": 999
+  },
+  {
+    "department": "Digital Seva",
+    "group": "Business enablement",
+    "name": "E-commerce Product Listing Guidance",
+    "description": "Organise product descriptions and listing requirements",
+    "documents": "Product images, specifications, pricing",
+    "source": "https://www.india.gov.in/",
+    "url": "digital.html#322-e-commerce-product-listing-guidance",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Cross-border taxation",
+    "name": "NRI PAN Status Guidance",
+    "description": "Review PAN status and official correction routes",
+    "documents": "PAN status, residency proof",
+    "source": "https://www.incometax.gov.in/",
+    "url": "nri.html#323-nri-pan-status-guidance",
+    "fee": 999
+  },
+  {
+    "department": "NRI Services",
+    "group": "Cross-border taxation",
+    "name": "Tax Residency Certificate Guidance",
+    "description": "Review residency certificate requirements with professional",
+    "documents": "Residency records, tax year",
+    "source": "https://www.incometax.gov.in/",
+    "url": "nri.html#324-tax-residency-certificate-guidance",
+    "fee": 1999
+  },
+  {
+    "department": "NRI Services",
+    "group": "Cross-border taxation",
+    "name": "Form 10F Guidance",
+    "description": "Review treaty documentation and applicable filing",
+    "documents": "Tax residency certificate, taxpayer details",
+    "source": "https://www.incometax.gov.in/",
+    "url": "nri.html#325-form-10f-guidance",
+    "fee": 999
+  },
+  {
+    "department": "NRI Services",
+    "group": "Cross-border taxation",
+    "name": "NRI TDS Review",
+    "description": "Review withholding records and applicable tax treatment",
+    "documents": "TDS certificates, income records",
+    "source": "https://www.incometax.gov.in/",
+    "url": "nri.html#326-nri-tds-review",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular services",
+    "name": "Consular Document Attestation",
+    "description": "Identify official attestation route for destination country",
+    "documents": "Document type, destination",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#327-consular-document-attestation",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular services",
+    "name": "Overseas Birth Registration Guidance",
+    "description": "Identify consular registration requirements",
+    "documents": "Birth record, parent citizenship details",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#328-overseas-birth-registration-guidance",
+    "fee": null
+  },
+  {
+    "department": "NRI Services",
+    "group": "Consular services",
+    "name": "Overseas Marriage Documentation",
+    "description": "Identify applicable consular documentation routes",
+    "documents": "Marriage record, jurisdiction",
+    "source": "https://www.mea.gov.in/",
+    "url": "nri.html#329-overseas-marriage-documentation",
+    "fee": null
+  }
+]

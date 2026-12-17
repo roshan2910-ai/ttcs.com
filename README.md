@@ -1,0 +1,5 @@
+# TTCS V34 Clarity — Modern Fintech + Futuristic 3D
+This is the complete static GitHub Pages preview. Extract the ZIP and upload its entire root contents (97 files, including hidden .nojekyll; zero subfolders). Do not upload the ZIP itself. If your repository already has public Pages enabled, a commit may publish immediately; approve any public launch first.
+For private local preview: extract, open a terminal inside the folder, run `python -m http.server 8000` (Windows: `py -m http.server 8000`), and open http://localhost:8000/index.html. This is preferred over double-click opening because static JSON requests may be blocked by file://.
+21 HTML pages and all 329 original department service guides retained. The original logo and pricing data are unchanged. All visuals included locally. The 3D banners are optimized visual renders with CSS animations, not live 3D models.
+GitHub Pages is static: no production account, payment, sensitive-data submission or backend. The original V23 full-stack source is preserved separately, unchanged; it has not been migrated to the V34 frontend. See test report.

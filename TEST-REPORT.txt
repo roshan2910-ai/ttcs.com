@@ -1,0 +1,13 @@
+TTCS V34 Clarity — Modern Fintech + Futuristic 3D | QA and handover
+Scope: cumulative V33 static preview redesign; no public deployment.
+Design: compact original-logo white navigation, bright ice-blue and royal-blue/gold visual identity, new original transparent 3D fintech hero generated for this project, 6 rotating slides, 7 department scenes, search-first homepage with four pastel service tiles and five direct department links, responsive CSS, reduced motion, retained animated assistant. The 3D scene uses optimized rendered assets and CSS animation, not interactive WebGL.
+PASS: 21 HTML pages present; all 329 merged-service IDs and article text compare exactly to V33.
+PASS: original logo, catalogue JSON/JS, plans, preview-pricing and preview-services files byte-identical to V33.
+PASS: 6,586 local href/src references checked, including local anchors; no missing targets or duplicate IDs detected.
+PASS: all 29 WebP images decode; new 3D hero retains alpha.
+PASS: all 21 pages contain one primary navigation menu; homepage 6 slides, 4 popular cards, 5 quick department links.
+PASS: Node syntax checks for all JavaScript files.
+PASS: isolated carousel logic simulation (next, previous, wraparound, dots, autoplay, pause/play, hover).
+PASS: final archive root is flat (97 files including .nojekyll), below 100-file requirement; ZIP CRC verified.
+LIMITATION: actual Chromium desktop/mobile browser rendering and interactive end-to-end testing could not be completed. Playwright installed but browser binary absent; Chromium wrapper points to missing executable; installation download returned HTTP 403. Responsive layouts have been implemented but not visually certified. External sites and live services not tested.
+Backend: separate package contains unchanged Original-V23-FullStack.zip, this preview and this report. New V34 design is static and not connected to backend; original backend has not been re-tested or modified. No live authentication, payment, or document processing in preview. No public deployment performed.
